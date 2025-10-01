@@ -1,0 +1,242 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    
+    background-image: url(Media/bg.jpg);
+    height: 80vh;
+    position: relative;
+}
+.main .box
+{
+height: 80vh;
+width: 100%;
+opacity: 0.4;
+position: absolute;
+background-color: black;
+top: 0px;
+}
+
+.btnE
+{
+    cursor: pointer;
+    align-items: center;
+    font-size: 11px;
+    background-color: black;
+    color: white;
+    border: 1.5px solid rgb(115, 115, 115);
+    width: 90px;
+    padding: 3.1px;
+}
+.btn-red-sm
+{
+    cursor: pointer;
+    color: white;
+    background-color: red;
+    border: 2px solid red;
+    padding: 2px;
+}
+nav{
+    max-width: 60vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 90px;
+}
+nav img{
+    cursor: pointer;
+    z-index: 10;
+    color: red;
+ position: relative;
+    width: 130px;
+}
+nav button{
+    z-index: 10;
+    position: relative;
+}
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+.s1
+{
+        font-size: 40px;
+        font-weight: 900;
+}
+.btn-red
+{
+    cursor: pointer;
+    color: white;
+    background-color: red;
+    border: 8.7px solid red;
+}
+.place{
+    
+    padding: 3.1px;
+    background-color: rgba(23, 23, 23, 0.2);
+    opacity: 0.89;
+    border: 2px solid grey;
+    width: 200px;
+    height: 25px;
+    
+    align-items: center;
+}
+.hero-buttons input{
+    color: white;
+    
+}
+.separation
+{
+    
+    height: 7px;
+    z-index: 20;
+    background-color: rgb(46, 44, 44);
+    position: relative;
+    top: 9px;
+}
+.firstsec{
+    color: white;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+}
+
+.secImg {
+    position: relative;
+     
+}
+.secImg img{
+    z-index: 10;
+    }
+.secImg video {
+    position: absolute;
+        width: 464px;
+    top: 102px;
+    right: 91px;
+    z-index:0;
+    position: absolute;
+}
+.enjoy
+{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 34px;
+    justify-content: center;
+}
+#e1{
+    font-size: 50px;
+    font-weight: bolder; 
+}
+.e3
+{
+    position: relative;
+    top: -400px;
+    left: 550px;
+    font-size: 50px;
+    font-weight: bolder; 
+}
+#e3{
+    padding: 2px;
+    position: relative;
+    top: -400px;
+    left: 550px;
+}
+.e4{
+    word-wrap: break-word;    /* Break long words */
+    white-space: normal;  
+    width: 380px; 
+}
+.head
+{
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 50px;
+    color: white;
+    display: flex;
+    margin-bottom: 30px;
+}
+ul{
+    position: relative;
+    left: 350px;
+
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ul li
+{
+    list-style: none;
+    text-align: left;
+    margin: 4px;
+    border: 1px solid grey;
+    background-color: #2d2d2d;
+   display: flex;
+   justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    color: white;
+}
+.faqso svg path {
+  stroke: white; /* or any color you want */
+}
+.faqso
+{
+    cursor: pointer;
+}
+.faqso ul li:hover{
+    background-color: rgb(33, 33, 33);
+    transition: all 0.5s ease-in-out;
+}
+
+.footer{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 23px;
+    color: white;
+}
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-item
+{
+    padding: 20px;
+ gap: 20px;
+color: white;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+
+
+@media screen and (max-width: 1300px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
